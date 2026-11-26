@@ -766,7 +766,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 1, y: 0}
   m_AnchorMax: {x: 1, y: 0}
-  m_AnchoredPosition: {x: -960, y: 540}
+  m_AnchoredPosition: {x: -1066.1, y: 511.24}
   m_SizeDelta: {x: 1920, y: 1080}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &567187267
@@ -1535,6 +1535,7 @@ GameObject:
   - component: {fileID: 1597807822}
   - component: {fileID: 1597807821}
   - component: {fileID: 1597807820}
+  - component: {fileID: 1597807824}
   m_Layer: 5
   m_Name: StartButton
   m_TagString: Untagged
@@ -1669,6 +1670,20 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1597807818}
   m_CullTransparentMesh: 1
+--- !u!114 &1597807824
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1597807818}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 40f732bcab65d954eb3951e26cdb64a6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ScaleUpDown
+  amount: 0.05
+  speed: 3
 --- !u!1 &1712226118
 GameObject:
   m_ObjectHideFlags: 0
